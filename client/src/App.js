@@ -10,7 +10,7 @@ function App() {
     e.preventDefault();
     console.log('Sending request to http://localhost:5000/shorten with URL:', longUrl);
     try {
-      const res = await axios.post('http://localhost:5000/shorten', { longUrl }, {
+      const res = await axios.post('/api/shorten', { longUrl }, {
         headers: {
           'Content-Type': 'application/json'
         }
